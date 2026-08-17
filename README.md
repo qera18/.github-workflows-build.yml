@@ -1,1 +1,1 @@
-# .github-workflows-build.yml
+Kopyalaname: Build and Checkon:push:branches: [ "master", "main" ]pull_request:branches: [ "master", "main" ]workflow_dispatch:jobs:build:runs-on: ubuntu-lateststeps:- name: Checkout projectuses: actions/checkout@v4- name: Set up JDKuses: actions/setup-java@v4with:java-version: '17'distribution: 'zulu'- name: Build with Gradlerun: ./gradlew make build --no-daemon
